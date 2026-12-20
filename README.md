@@ -1,9 +1,9 @@
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-header?username=akiie19&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F195066685%3Fu%3D77ab9407801c465e317a0a8570eb0639efe7cb85%26v%3D4&mode=light&v=2026-12-20-v2" /><img src="https://www.gitskins.com/api/section/grid-header?username=akiie19&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F195066685%3Fu%3D77ab9407801c465e317a0a8570eb0639efe7cb85%26v%3D4&mode=dark&v=2026-12-20-v2" width="100%" alt="Abdul Malik Hakim (@akiie19)" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/grid-header-light.svg" /><img src="./assets/grid-header-dark.svg" width="100%" alt="Abdul Malik Hakim (@akiie19) - Informatics Student at UIN Suska Riau" /></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-about?username=akiie19&mode=light&v=2026-12-20-v2" /><img src="https://www.gitskins.com/api/section/grid-about?username=akiie19&mode=dark&v=2026-12-20-v2" width="100%" alt="About @akiie19" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/grid-about-light.svg" /><img src="./assets/grid-about-dark.svg" width="100%" alt="About @akiie19" /></picture>
 </p>
 
 <p align="center">
