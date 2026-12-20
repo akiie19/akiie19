@@ -18,6 +18,7 @@ I learn software engineering by building things, breaking them, and figuring out
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 #### Selected Projects
+- [**Data Compression Performance Analysis**](https://github.com/akiie19/uas-statistik-topik05-kompresi-kelompok2) · Python benchmarking and statistical analysis comparing Gzip, Zstandard, and LZ4 across compression speed, decompression throughput, and space savings using paired t-tests, Wilcoxon signed-rank, and Friedman tests.
 - [**Academic Management System**](https://github.com/akiie19/uas-struktur-data-kel4-akademik) · Python & JavaScript application for student registration and academic records with custom data structures, performance benchmarks, unit tests, CLI, and a web GUI.
 - [**8-Puzzle BFS Analysis**](https://github.com/akiie19/uas-daa-bfs-8puzzle) · Python Breadth-First Search solver and complexity analysis for the 8-Puzzle problem with automated unit tests.
 
