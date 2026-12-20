@@ -1,3 +1,13 @@
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=akiie19&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F195066685%3Fu%3D77ab9407801c465e317a0a8570eb0639efe7cb85%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=akiie19&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F195066685%3Fu%3D77ab9407801c465e317a0a8570eb0639efe7cb85%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Abdul Malik Hakim's projects" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=akiie19&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=akiie19&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
+
 ### Hi, I'm Abdul Malik Hakim 👋
 
 I learn software engineering by building things, breaking them, and figuring out how to put them back together with cleaner code. My work centers on Python, web development, and backend fundamentals.
@@ -18,13 +28,13 @@ I learn software engineering by building things, breaking them, and figuring out
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 #### Selected Projects
-- [**Data Compression Performance Analysis**](https://github.com/akiie19/uas-statistik-topik05-kompresi-kelompok2) · Python benchmarking and statistical analysis comparing Gzip, Zstandard, and LZ4 across compression speed, decompression throughput, and space savings using paired t-tests, Wilcoxon signed-rank, and Friedman tests.
-- [**Academic Management System**](https://github.com/akiie19/uas-struktur-data-kel4-akademik) · Python & JavaScript application for student registration and academic records with custom data structures, performance benchmarks, unit tests, CLI, and a web GUI.
-- [**8-Puzzle BFS Analysis**](https://github.com/akiie19/uas-daa-bfs-8puzzle) · Python Breadth-First Search solver and complexity analysis for the 8-Puzzle problem with automated unit tests.
 
-#### GitHub Activity
+<a href="https://github.com/akiie19/uas-statistik-topik05-kompresi-kelompok2"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=akiie19&i=0&r=uas-statistik-topik05-kompresi-kelompok2&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=akiie19&i=0&r=uas-statistik-topik05-kompresi-kelompok2&mode=dark&v=2026-11-11" width="49%" alt="uas-statistik-topik05-kompresi-kelompok2: Analisis Performa Algoritma Kompresi Data (Gzip vs. Zstandard vs. LZ4)" /></picture></a> <a href="https://github.com/akiie19/uas-struktur-data-kel4-akademik"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=akiie19&i=1&r=uas-struktur-data-kel4-akademik&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=akiie19&i=1&r=uas-struktur-data-kel4-akademik&mode=dark&v=2026-11-11" width="49%" alt="uas-struktur-data-kel4-akademik: Sistem Manajemen Akademik dan Registrasi Mahasiswa" /></picture></a>
+<a href="https://github.com/akiie19/uas-daa-bfs-8puzzle"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=akiie19&i=2&r=uas-daa-bfs-8puzzle&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=akiie19&i=2&r=uas-daa-bfs-8puzzle&mode=dark&v=2026-11-11" width="49%" alt="uas-daa-bfs-8puzzle: Analysis of BFS for the 8-Puzzle Problem" /></picture></a>
+
+#### Activity
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akiie19&theme=github_dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akiie19&theme=default" />
-  <img alt="Hkiee's GitHub Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akiie19&theme=default" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=akiie19&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=akiie19&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
